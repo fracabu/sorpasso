@@ -1,0 +1,8 @@
+# Cloudflare Pages (piano Free) — progetto sorpasso.
+# Build: npm run build → dist/. Functions in functions/api (contact, contacts, login).
+# Le variabili segrete (POSTGRES_URL, GMAIL_EMAIL, GMAIL_PASS, ADMIN_EMAIL, ADMIN_PASSWORD, JWT_SECRET)
+# stanno nei segreti del progetto Pages, non qui: `npx wrangler pages secret put NOME --project-name sorpasso`.
+# Le funzioni Vercel in api/ restano per la produzione attuale finché il dominio non passa.
+name = "sorpasso"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-11-01"

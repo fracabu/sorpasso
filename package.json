@@ -9,6 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@neondatabase/serverless": "^1.2.2",
     "@vercel/postgres": "^0.10.0",
     "@vueuse/core": "^10.7.0",
     "@vueuse/head": "^2.0.0",
